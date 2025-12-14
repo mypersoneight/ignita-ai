@@ -1,0 +1,8 @@
+{
+  "name": "IgnitaAI",
+  "description": "An AI chatbot that provides rich text responses, including formatted text, syntax-highlighted code blocks with copy/preview functionality, and downloadable step-by-step guides. The chatbot remembers the entire conversation and allows for stopping message generation.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
